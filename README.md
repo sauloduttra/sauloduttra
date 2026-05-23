@@ -7,28 +7,66 @@
 
 ---
 
-Desenvolvedor explorando full-stack moderno e performance computing.
-Construindo em público, aprendendo em aberto.
+Construindo em público quatro pilares ortogonais — quant em derivativos,
+microestrutura, consenso distribuído e HPC.
 
-### Stack que tô trabalhando
+## 🛠 Projetos autorais
+
+### [convexity-lab](https://github.com/sauloduttra/convexity-lab) · `Python`
+Option pricing toolkit: Black-Scholes-Merton com todos os Greeks até segunda
+ordem (incluindo a superfície de Gamma) **+** Heston stochastic volatility via
+inversão de Fourier (little-trap form). Monte Carlo com antithetic variates,
+solver de IV Newton + Brent, 21 testes provando degeneração BSM e log-matching.
+
+`BSM` `Heston` `Fourier inversion` `21/21 tests` `v0.2.0`
+
+### [lob-engine](https://github.com/sauloduttra/lob-engine) · `C++20`
+Limit order book single-threaded com matching engine: price-time priority,
+crossing limits que se auto-casam, market orders que andam por níveis,
+cancel O(1) via iteradores estáveis de `std::list` em `unordered_map`.
+**6.34M ops/s · 158 ns/op · ~11× mais rápido que Python+sortedcontainers** no
+mesmo workload de 1M eventos.
+
+`C++20` `matching engine` `6.34M ops/s` `11/11 tests` `v0.1.0`
+
+### [raft-py](https://github.com/sauloduttra/raft-py) · `Python`
+Implementação do consenso **Raft** (Ongaro 2014, Figura 2 verbatim) com rede
+simulada determinística — partição, drop, latência configuráveis. Testes
+provam election safety (≤ 1 líder por termo), log matching property,
+recuperação de partição com catch-up automático. **12/12 testes em 0.08s.**
+
+`distributed` `Raft` `consensus` `simulated network` `12/12 tests` `v0.1.0`
+
+### [mini-blas](https://github.com/sauloduttra/mini-blas) · `C++20 + AVX2`
+SGEMM em cinco versões progressivas, uma técnica adicionada por arquivo:
+naive → loop reorder (ikj) → cache blocking → AVX2 4×16 micro-kernel → OpenMP.
+**0.5 GFLOPS → 909 GFLOPS no i9-13900K (1783× speedup).** Bate numpy/OpenBLAS
+no mesmo hardware (README explica honestamente por quê: scheduling de threads
+em arquitetura híbrida P+E, não superioridade do kernel).
+
+`HPC` `AVX2` `FMA` `cache blocking` `OpenMP` `909 GFLOPS` `v0.1.0`
+
+---
+
+## 📚 Estante de estudo
+
+74 repos curados como referência de mercado em 15 categorias — boilerplates,
+auth, UI kits, dashboards, billing, BaaS, jobs/queues, DevOps, observability,
+AI/LLM, realtime, forms, testing, security e awesome lists.
+Aba [Repositories](https://github.com/sauloduttra?tab=repositories).
+
+---
+
+## ⚙️ Stack que tô trabalhando
 
 ```
 TypeScript · Next.js · React · Tailwind · shadcn/ui
 Node.js · tRPC · Drizzle · PostgreSQL
-C++ · Python · Docker · GitHub Actions
+C++ (AVX2, OpenMP) · Python (numpy, scipy)
+Docker · GitHub Actions
 ```
 
-### O que tô fazendo agora
-
-- 🏗️  Montando meu primeiro MVP em t3-app + Drizzle + Better Auth
-- 📚 Estudando arquitetura SaaS multi-tenant e billing
-- ⚡ Brincando com benchmarks de performance — i9-13900K + AVX2 entregando ~800× speedup em workloads compute-bound vs Python puro
-
-### Estante de estudo
-
-Curei ~70 repos como referência de mercado em 15 categorias — boilerplates, auth, UI kits, dashboards, billing, BaaS, jobs/queues, DevOps, observability, AI/LLM, realtime, forms, testing, security e awesome lists. Ver a aba [Repositories](https://github.com/sauloduttra?tab=repositories) ↓
-
-### Contato
+## 📬 Contato
 
 <!-- preencher conforme quiser -->
 - 📧 _em breve_
