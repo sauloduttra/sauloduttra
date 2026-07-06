@@ -1,7 +1,7 @@
 <h1 align="center">Saulo Duttra</h1>
 
 <p align="center">
-  <sub><i>"trabalho pra caralho"</i></sub><br>
+  <sub><i>quant finance × systems engineering · from first principles</i></sub><br>
   Rio de Janeiro · 🇧🇷
 </p>
 
@@ -96,10 +96,7 @@ Docker · GitHub Actions
 
 ## 📬 Contato
 
-<!-- preencher conforme quiser -->
-- 📧 _em breve_
-- 💼 _em breve_
-- 🌐 _em breve_
+🌐 **Dutra Quantum** — software house · [dutraquantum.click](https://dutraquantum.click)
 
 ---
 
